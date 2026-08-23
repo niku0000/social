@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>職場社交備忘錄</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f5f6f8;
+    --card:#ffffff;
+    --ink:#1d2430;
+    --sub:#5c6675;
+    --line:#e6e9ee;
+    --accent:#3a6ea5;
+    --accent-soft:#eaf1f8;
+    --tip:#8a94a6;
+    --shadow:0 1px 3px rgba(20,30,50,.06),0 6px 20px rgba(20,30,50,.05);
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --bg:#14171c;--card:#1c2129;--ink:#e8ebf0;--sub:#9aa4b3;
+      --line:#2a3038;--accent:#7db0e6;--accent-soft:#232d38;--tip:#7a8494;
+      --shadow:0 1px 3px rgba(0,0,0,.3),0 6px 20px rgba(0,0,0,.25);
+    }
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    font-family:"Noto Sans TC",system-ui,-apple-system,"PingFang TC","Microsoft JhengHei",sans-serif;
+    background:var(--bg);color:var(--ink);line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:760px;margin:0 auto;padding:0 20px 80px}
+  header{padding:56px 0 8px;text-align:center}
+  h1{font-size:1.9rem;font-weight:700;letter-spacing:.5px}
+  .lede{color:var(--sub);font-size:1rem;margin-top:12px;line-height:1.9}
+  .lede strong{color:var(--accent);font-weight:500}
+
+  /* nav */
+  nav{
+    position:sticky;top:0;z-index:10;background:var(--bg);
+    padding:16px 0 12px;margin:24px 0 8px;
+    display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;
+    -webkit-overflow-scrolling:touch;
+  }
+  nav::-webkit-scrollbar{display:none}
+  nav a{
+    flex:0 0 auto;text-decoration:none;color:var(--sub);
+    font-size:.9rem;padding:7px 14px;border-radius:999px;
+    background:var(--card);border:1px solid var(--line);white-space:nowrap;
+    transition:.15s;
+  }
+  nav a:hover{color:var(--accent);border-color:var(--accent)}
+
+  section{margin-top:40px;scroll-margin-top:76px}
+  .sec-head{display:flex;align-items:baseline;gap:12px;margin-bottom:18px;padding-left:2px}
+  .sec-head .no{
+    font-size:.8rem;font-weight:700;color:#fff;background:var(--accent);
+    width:26px;height:26px;border-radius:50%;display:grid;place-items:center;flex:0 0 auto;
+  }
+  .sec-head h2{font-size:1.25rem;font-weight:700}
+  .sec-head p{color:var(--tip);font-size:.85rem;margin-left:auto;text-align:right}
+
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:14px;
+    padding:20px 22px;margin-bottom:14px;box-shadow:var(--shadow);
+  }
+  .card h3{font-size:1.02rem;font-weight:500;margin-bottom:8px}
+  .card p{color:var(--sub);font-size:.95rem}
+  .card .eg{
+    margin-top:12px;padding:12px 14px;background:var(--accent-soft);
+    border-radius:9px;font-size:.9rem;color:var(--ink);
+    border-left:3px solid var(--accent);
+  }
+  .card .eg b{color:var(--accent);font-weight:500}
+
+  footer{margin-top:56px;text-align:center;color:var(--tip);font-size:.85rem;line-height:2}
+  footer .quote{
+    background:var(--card);border:1px solid var(--line);border-radius:14px;
+    padding:24px;margin-bottom:24px;color:var(--ink);font-size:1rem;box-shadow:var(--shadow);
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <h1>職場社交備忘錄</h1>
+    <p class="lede">
+      不是要交朋友，是把<strong>職場人際維護</strong>拆成可以照做的動作。<br>
+      內向不用改，改動作就好。
+    </p>
+  </header>
+
+  <nav>
+    <a href="#s1">① 向主管請示・彙報</a>
+    <a href="#s2">② 會議與團體場合</a>
+    <a href="#s3">③ 初次見面・破冰</a>
+    <a href="#s4">④ 日常對話・接話</a>
+    <a href="#s5">⑤ 人情往來・分寸</a>
+    <a href="#s6">⑥ 事後維繫</a>
+  </nav>
+
+  <!-- 1 -->
+  <section id="s1">
+    <div class="sec-head"><span class="no">1</span><h2>向主管請示・彙報</h2><p>越資深越要帶著方案問</p></div>
+
+    <div class="card">
+      <h3>問之前，先想清楚「為什麼問」</h3>
+      <p>開口前先釐清：我為什麼要問這個問題？我希望主管給我什麼答案？想清楚了再問，話才會準。</p>
+    </div>
+
+    <div class="card">
+      <h3>準備到能回答主管三個追問</h3>
+      <p>備好足夠的案情說明（口頭或必要的紙本、公文），並想像自己是主管，會希望往哪個方向辦、可能會問什麼。目標是準備到能回答三個以上的追問。</p>
+    </div>
+
+    <div class="card">
+      <h3>用「三段式」彙報，別空手丟問題</h3>
+      <p>不要只問「這案子接下來怎麼辦？要 A 還是 B？」——那顯得沒準備。改用三段式：</p>
+      <div class="eg">
+        <b>① 案情說明：</b>這案子目前初步規劃是___，上次已開會討論過，但廠商想確定 A 還是 B 方案。<br>
+        <b>② 我的問題：</b>A 和去年一樣但去年民眾回饋不佳；B 有創意但和大老闆方向不太合，我需要請廠商再調 B 嗎，還是就用 B？<br>
+        <b>③ 確認下一步：</b>好，我會請廠商這兩天調整後再送出來。
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>裁示後沒懂，至少確認「下一步做什麼」</h3>
+      <p>主管裁示完若不理解，盡量問到懂，下次才不會搞錯；真的無法理解，至少確認接下來具體要做的第一件事是什麼。</p>
+    </div>
+  </section>
+
+  <!-- 2 -->
+  <section id="s2">
+    <div class="sec-head"><span class="no">2</span><h2>會議與團體場合</h2><p>質重於量</p></div>
+
+    <div class="card">
+      <h3>照顧角落那個不說話的人</h3>
+      <p>聚會或會議時，多留意在角落沒說話的人，遞句話、給個台階。他會記得這份體貼，往後也更願意幫你。</p>
+    </div>
+
+    <div class="card">
+      <h3>別想認識全場，鎖定一個人聊深</h3>
+      <p>一場聚會不用跟每個人都熟。挑一個人好好聊，帶走一個能持續往來的聯絡方式，就算贏。</p>
+    </div>
+
+    <div class="card">
+      <h3>對每個人的付出都保持尊重</h3>
+      <p>對能力、位置不如你的同事，越尊重，關係越穩。看輕人的態度會被記住，尊重也是。</p>
+    </div>
+  </section>
+
+  <!-- 3 -->
+  <section id="s3">
+    <div class="sec-head"><span class="no">3</span><h2>初次見面・破冰</h2><p>不會聊天就問問題</p></div>
+
+    <div class="card">
+      <h3>記住名字或喜好，好感度直線上升</h3>
+      <p>第一次見面後，下次能叫出對方名字、記得他的喜好，你在他心裡的分數會明顯往上。對想長期往來的對象特別有效。</p>
+    </div>
+
+    <div class="card">
+      <h3>準備三個問題，比準備話題有用</h3>
+      <p>不用硬找話題。準備幾個開放式問題就好，一句「你當初怎麼開始做這行的？」往往能聊上十分鐘。</p>
+    </div>
+
+    <div class="card">
+      <h3>記細節比記名字更值錢</h3>
+      <p>下次見面問一句「上次你說的那個案子後來怎麼樣了？」，對方會記住你一整年。</p>
+    </div>
+  </section>
+
+  <!-- 4 -->
+  <section id="s4">
+    <div class="sec-head"><span class="no">4</span><h2>日常對話・接話</h2><p>接不上話也有動作可做</p></div>
+
+    <div class="card">
+      <h3>接不上話，就重複對方最後一句</h3>
+      <p>不知道怎麼回時，重複對方剛說的最後幾個字，加一句「怎麼說？」，話題就能自然延續。</p>
+      <div class="eg">對方：「我最近在忙一個蠻棘手的專案。」<br>你：「<b>棘手的專案</b>？怎麼說？」</div>
+    </div>
+
+    <div class="card">
+      <h3>對方欲言又止時，安靜地等</h3>
+      <p>有人話說一半留一半，這時別急著接。目不轉睛看著他、保持沉默，幾秒內他多半會自己繼續說下去——很少人受得了長時間的沉默。</p>
+    </div>
+
+    <div class="card">
+      <h3>投其所好，加上恰如其分的分寸</h3>
+      <p>會說話能搞定一半的人；懂得順著對方在意的點、給得恰到好處，才是真正把關係做穩。過猶不及，重點在「剛剛好」。</p>
+    </div>
+  </section>
+
+  <!-- 5 -->
+  <section id="s5">
+    <div class="sec-head"><span class="no">5</span><h2>人情往來・分寸</h2><p>帳算清楚，關係才長久</p></div>
+
+    <div class="card">
+      <h3>受人幫忙，除了道謝還要回報</h3>
+      <p>有人幫了你，不管對方提不提，除了道謝都要懂得回報。這才叫懂人情世故，下次有事對方也才願意再幫。</p>
+    </div>
+
+    <div class="card">
+      <h3>朋友的店消費，照樣付錢</h3>
+      <p>到熟人店裡吃飯消費，一定給錢。表面他不計較，心裡卻算得清楚——這反而是把交情維持乾淨的方式。</p>
+    </div>
+
+    <div class="card">
+      <h3>想拉近距離，先請對方幫個小忙</h3>
+      <p>想認識某個人，可以先請他幫一個能輕鬆完成的小忙，之後你就有自然的理由回請一頓飯，關係就搭上線了。</p>
+    </div>
+  </section>
+
+  <!-- 6 -->
+  <section id="s6">
+    <div class="sec-head"><span class="no">6</span><h2>事後維繫</h2><p>內向的人贏在事後</p></div>
+
+    <div class="card">
+      <h3>離場前補一句「我回去試試」</h3>
+      <p>要走之前補一句：「今天你講的那件事，我回去試試。」被記住的往往是這句，而不是現場多會講。</p>
+    </div>
+
+    <div class="card">
+      <h3>離場後 24 小時內，傳一句訊息</h3>
+      <p>現場表現普通沒關係。散場後一天內傳一則簡短訊息，就能把這次接觸留下痕跡。社交弱的人，就贏在事後這一步。</p>
+    </div>
+
+    <div class="card">
+      <h3>把互動拆成可以照做的動作</h3>
+      <p>不用逼自己變外向。準備問題、重複最後一句、事後傳訊息——把社交拆成一個個能照做的動作，內向也能穩穩維繫關係。</p>
+    </div>
+  </section>
+
+  <footer>
+    <div class="quote">內向不用改，改動作就好。</div>
+    職場社交備忘錄 · 持續增修
+  </footer>
+
+</div>
+</body>
+</html>
