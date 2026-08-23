@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>面試求職備忘錄</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f5f6f8;--card:#ffffff;--ink:#1d2430;--sub:#5c6675;--line:#e6e9ee;
+    --accent:#b5651d;--accent-soft:#f6ede3;--tip:#8a94a6;
+    --shadow:0 1px 3px rgba(20,30,50,.06),0 6px 20px rgba(20,30,50,.05);
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --bg:#14171c;--card:#1c2129;--ink:#e8ebf0;--sub:#9aa4b3;
+      --line:#2a3038;--accent:#e0a86a;--accent-soft:#2b241c;--tip:#7a8494;
+      --shadow:0 1px 3px rgba(0,0,0,.3),0 6px 20px rgba(0,0,0,.25);
+    }
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:"Noto Sans TC",system-ui,-apple-system,"PingFang TC","Microsoft JhengHei",sans-serif;
+    background:var(--bg);color:var(--ink);line-height:1.75;-webkit-font-smoothing:antialiased;}
+  .wrap{max-width:760px;margin:0 auto;padding:0 20px 80px}
+  .back{display:inline-block;margin-top:28px;color:var(--sub);text-decoration:none;font-size:.9rem}
+  .back:hover{color:var(--accent)}
+  header{padding:20px 0 8px;text-align:center}
+  h1{font-size:1.9rem;font-weight:700;letter-spacing:.5px}
+  .lede{color:var(--sub);font-size:1rem;margin-top:12px;line-height:1.9}
+  .lede strong{color:var(--accent);font-weight:500}
+  nav{position:sticky;top:0;z-index:10;background:var(--bg);padding:16px 0 12px;margin:24px 0 8px;
+    display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;}
+  nav::-webkit-scrollbar{display:none}
+  nav a{flex:0 0 auto;text-decoration:none;color:var(--sub);font-size:.9rem;padding:7px 14px;
+    border-radius:999px;background:var(--card);border:1px solid var(--line);white-space:nowrap;transition:.15s;}
+  nav a:hover{color:var(--accent);border-color:var(--accent)}
+  section{margin-top:40px;scroll-margin-top:76px}
+  .sec-head{display:flex;align-items:baseline;gap:12px;margin-bottom:18px;padding-left:2px}
+  .sec-head .no{font-size:.8rem;font-weight:700;color:#fff;background:var(--accent);
+    width:26px;height:26px;border-radius:50%;display:grid;place-items:center;flex:0 0 auto;}
+  .sec-head h2{font-size:1.25rem;font-weight:700}
+  .sec-head p{color:var(--tip);font-size:.85rem;margin-left:auto;text-align:right}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;
+    padding:20px 22px;margin-bottom:14px;box-shadow:var(--shadow);}
+  .card h3{font-size:1.02rem;font-weight:500;margin-bottom:8px}
+  .card p{color:var(--sub);font-size:.95rem}
+  .card ol,.card ul{color:var(--sub);font-size:.95rem;margin:8px 0 0 1.2em}
+  .card li{margin-bottom:5px}
+  .card .eg{margin-top:12px;padding:12px 14px;background:var(--accent-soft);border-radius:9px;
+    font-size:.9rem;color:var(--ink);border-left:3px solid var(--accent);}
+  .card .eg b{color:var(--accent);font-weight:500}
+  footer{margin-top:56px;text-align:center;color:var(--tip);font-size:.85rem;line-height:2}
+  footer .quote{background:var(--card);border:1px solid var(--line);border-radius:14px;
+    padding:24px;margin-bottom:24px;color:var(--ink);font-size:1rem;box-shadow:var(--shadow);}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <a class="back" href="index.html">← 回職場社交備忘錄</a>
+
+  <header>
+    <h1>面試求職備忘錄</h1>
+    <p class="lede">
+      面試比的不是誰厲害，是誰<strong>準備得完整、呈現得穩</strong>。<br>
+      把答案先寫下來、練熟，臨場就不會慌。
+    </p>
+  </header>
+
+  <nav>
+    <a href="#s1">① 心態</a>
+    <a href="#s2">② 外在儀容</a>
+    <a href="#s3">③ 面試進行中</a>
+    <a href="#s4">④ 五大必考題</a>
+    <a href="#s5">⑤ 加分小動作</a>
+    <a href="#s6">⑥ 履歷</a>
+  </nav>
+
+  <!-- 1 -->
+  <section id="s1">
+    <div class="sec-head"><span class="no">1</span><h2>心態</h2><p>有把握地呈現</p></div>
+    <div class="card">
+      <h3>把亮點講足，別自己先打折</h3>
+      <p>很多人會下意識把自己的能力說小。該做的是有把握地把亮點講足、講具體——不是誇大不實，而是不要因為緊張就自我貶低。你來面試，就是因為你配得上這個位子。</p>
+    </div>
+  </section>
+
+  <!-- 2 -->
+  <section id="s2">
+    <div class="sec-head"><span class="no">2</span><h2>外在儀容</h2><p>正式，但乾淨即可</p></div>
+    <div class="card">
+      <h3>穿正式一點，一定要帶領子</h3>
+      <p>妝容乾淨、穿著正式去面試。基本款：白襯衫＋西裝褲或牛仔褲。重點是<b>要有領子</b>，整體俐落即可，不用名牌。</p>
+    </div>
+  </section>
+
+  <!-- 3 -->
+  <section id="s3">
+    <div class="sec-head"><span class="no">3</span><h2>面試進行中</h2><p>不卑不亢</p></div>
+    <div class="card">
+      <h3>面帶微笑，他問什麼你答什麼</h3>
+      <p>全程保持微笑，不要跟面試官搶話。他問什麼、你答什麼，答完停下來，讓對話有節奏。</p>
+    </div>
+    <div class="card">
+      <h3>不卑不亢，看著對方的眼睛說</h3>
+      <p>回答時看著面試官的眼睛，覺得自己配得上，但也不過度自負。緊張時人容易吞口水、講話不順、突然尷尬——這些面試官都看得出來。事先練熟答案，就能穩住不結巴。</p>
+    </div>
+  </section>
+
+  <!-- 4 -->
+  <section id="s4">
+    <div class="sec-head"><span class="no">4</span><h2>五大必考題</h2><p>寫下來、背熟、靈活用</p></div>
+    <div class="card">
+      <h3>翻來覆去就這五題，先寫成稿</h3>
+      <p>絕大多數面試都繞著這五題。把它們寫成文件、想好怎麼答、練到熟，就不會卡殼。答的時候會說話、討喜、嘴甜一點，但不要太殷勤。</p>
+      <div class="eg">
+        <b>1.</b> 自我介紹一下<br>
+        <b>2.</b> 上一份工作為什麼離職？<br>
+        <b>3.</b> 你有沒有把握和能力接手這份工作？<br>
+        <b>4.</b> 你的職業規劃是什麼？<br>
+        <b>5.</b> 為什麼選擇我們公司？
+      </div>
+    </div>
+  </section>
+
+  <!-- 5 -->
+  <section id="s5">
+    <div class="sec-head"><span class="no">5</span><h2>加分小動作</h2><p>讓人覺得你很好相處</p></div>
+    <div class="card">
+      <h3>對遇到的同事也微笑、聊兩句</h3>
+      <p>面試過程遇到的其他同事，也對他們微笑，稍微自來熟地聊兩句，展現自己和善、好相處。這些印象有時也會傳回面試官耳裡。</p>
+    </div>
+  </section>
+
+  <!-- 6 -->
+  <section id="s6">
+    <div class="sec-head"><span class="no">6</span><h2>履歷</h2><p>讓能力被看見</p></div>
+    <div class="card">
+      <h3>接觸過的工作與能力，都寫上去</h3>
+      <p>所有做過的工作、會的技能，都寫進履歷，讓能力具體被看見。重點是把經歷「翻譯」成對方看得懂的優勢。</p>
+      <div class="eg">
+        例如「文員轉崗 CAD 製圖員、一週內學會」——這一句就同時證明了<b>抗壓能力強</b>與<b>學習能力強</b>。
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="quote">面試不是比誰厲害，是比誰準備得完整、呈現得穩。</div>
+    面試求職備忘錄 · 持續增修
+  </footer>
+
+</div>
+</body>
+</html>
